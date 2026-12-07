@@ -14,4 +14,4 @@ generated-action clips).
 `js/turn3d.js` is that drag-to-turn row (WebGL); `js/three.module.min.js` and `js/OrbitControls.js` are three.js 0.170.0
 (MIT), the controls' import path pointed at the local copy.
 
-The page carries `noindex` until the paper's arXiv version is out.
+The page carried `noindex` until the paper's arXiv version was out ([arXiv:2612.06393](https://arxiv.org/abs/2612.06393), 2026-12-03).
